@@ -54,7 +54,7 @@ class BCD {
         if (i < 0) {
             i += this.length;
         }
-        const byte = this.buffer[i >> 1];
+        const byte = this.buffer[Math.floor(i / 2)];
         return i % 2 === 0 ? (byte >> 4) & this.mask : byte & this.mask;
     }
 }
