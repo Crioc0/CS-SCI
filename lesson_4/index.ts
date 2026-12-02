@@ -3,7 +3,7 @@
 function cyclicLeftShift(value: number, shift: number): number {
   value = value >>> 0;
   shift = shift % 32;
-  if ((shift = 0)) {
+  if (shift == 0) {
     return value;
   }
 
