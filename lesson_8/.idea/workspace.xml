@@ -1,0 +1,198 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<project version="4">
+  <component name="AutoImportSettings">
+    <option name="autoReloadType" value="SELECTIVE" />
+  </component>
+  <component name="ChangeListManager">
+    <list default="true" id="85efebdf-2418-4cc4-8994-edf897f5d96d" name="Changes" comment="Переделал 8 задание" />
+    <option name="SHOW_DIALOG" value="false" />
+    <option name="HIGHLIGHT_CONFLICTS" value="true" />
+    <option name="HIGHLIGHT_NON_ACTIVE_CHANGELIST" value="false" />
+    <option name="LAST_RESOLUTION" value="IGNORE" />
+  </component>
+  <component name="Git.Settings">
+    <option name="RECENT_GIT_ROOT_PATH" value="$PROJECT_DIR$/.." />
+  </component>
+  <component name="GitHubPullRequestSearchHistory">{
+  &quot;lastFilter&quot;: {
+    &quot;state&quot;: &quot;OPEN&quot;,
+    &quot;assignee&quot;: &quot;Crioc0&quot;
+  }
+}</component>
+  <component name="GithubPullRequestsUISettings">{
+  &quot;selectedUrlAndAccountId&quot;: {
+    &quot;url&quot;: &quot;https://github.com/Crioc0/CS-SCI.git&quot;,
+    &quot;accountId&quot;: &quot;912e683f-06b5-437e-9024-3b43b8a9abb3&quot;
+  }
+}</component>
+  <component name="McpProjectServerCommands">
+    <commands />
+    <urls />
+  </component>
+  <component name="NextEditCompletionFeaturesState">
+    <decayedCancelled>
+      <entry key="MS100" value="1.032235794647782" />
+      <entry key="MS500" value="1.8317298592266433" />
+      <entry key="S2" value="3.4849704415650606" />
+      <entry key="S5" value="4.895258625361352" />
+      <entry key="S10" value="5.756288984382136" />
+      <entry key="S30" value="6.531536831931834" />
+      <entry key="S60" value="6.758153701533909" />
+      <entry key="M2" value="6.8770997818620465" />
+      <entry key="M5" value="6.950355675580672" />
+      <entry key="M10" value="6.975097098144553" />
+      <entry key="M15" value="6.983757360606602" />
+      <entry key="M30" value="7.190087193958914" />
+      <entry key="H1" value="11.714939147424337" />
+      <entry key="H2" value="30.224905403200836" />
+      <entry key="H4" value="58.644016566101506" />
+      <entry key="D1" value="107.62565558380194" />
+      <entry key="W1" value="119.82689395963108" />
+    </decayedCancelled>
+    <decayedSelected>
+      <entry key="MS100" value="0.0" />
+      <entry key="MS500" value="0.0" />
+      <entry key="S2" value="0.0" />
+      <entry key="S5" value="0.0" />
+      <entry key="S10" value="0.0" />
+      <entry key="S30" value="5.0637468778832205E-149" />
+      <entry key="S60" value="1.011198702246448E-74" />
+      <entry key="M2" value="1.7129532007222155E-37" />
+      <entry key="M5" value="1.0887562879834925E-14" />
+      <entry key="M10" value="8.09084600718156E-7" />
+      <entry key="M15" value="3.879311647025247E-4" />
+      <entry key="M30" value="0.2021798218996517" />
+      <entry key="H1" value="4.769786575008539" />
+      <entry key="H2" value="23.3579748069149" />
+      <entry key="H4" value="51.7938926948229" />
+      <entry key="D1" value="100.6749849193071" />
+      <entry key="W1" value="112.83481443272262" />
+    </decayedSelected>
+    <decayedShown>
+      <entry key="MS100" value="0.9902004404153216" />
+      <entry key="MS500" value="1.817004925742625" />
+      <entry key="S2" value="3.4781351680786163" />
+      <entry key="S5" value="4.891410159061848" />
+      <entry key="S10" value="5.754019275381068" />
+      <entry key="S30" value="6.530675913377164" />
+      <entry key="S60" value="6.757707946208429" />
+      <entry key="M2" value="6.876872886461122" />
+      <entry key="M5" value="6.9502639272010995" />
+      <entry key="M10" value="6.975051864198093" />
+      <entry key="M15" value="6.9841140238095125" />
+      <entry key="M30" value="7.392104125924366" />
+      <entry key="H1" value="16.482934144248006" />
+      <entry key="H2" value="53.578457550405055" />
+      <entry key="H4" value="110.43298099988928" />
+      <entry key="D1" value="208.29903708521428" />
+      <entry key="W1" value="232.66145147798483" />
+    </decayedShown>
+  </component>
+  <component name="ProjectColorInfo">{
+  &quot;associatedIndex&quot;: 7,
+  &quot;fromUser&quot;: false
+}</component>
+  <component name="ProjectId" id="3NUsu0sTomqUqKA6VmGUDwciYA6" />
+  <component name="ProjectViewState">
+    <option name="autoscrollFromSource" value="true" />
+    <option name="autoscrollToSource" value="true" />
+    <option name="hideEmptyMiddlePackages" value="true" />
+    <option name="showLibraryContents" value="true" />
+  </component>
+  <component name="PropertiesComponent">{
+  &quot;keyToString&quot;: {
+    &quot;ModuleVcsDetector.initialDetectionPerformed&quot;: &quot;true&quot;,
+    &quot;RunOnceActivity.MCP Project settings loaded&quot;: &quot;true&quot;,
+    &quot;RunOnceActivity.ShowReadmeOnStart&quot;: &quot;true&quot;,
+    &quot;RunOnceActivity.git.unshallow&quot;: &quot;true&quot;,
+    &quot;RunOnceActivity.typescript.service.memoryLimit.init&quot;: &quot;true&quot;,
+    &quot;codeWithMe.voiceChat.enabledByDefault&quot;: &quot;false&quot;,
+    &quot;git-widget-placeholder&quot;: &quot;main&quot;,
+    &quot;last_opened_file_path&quot;: &quot;C:/Users/User/WebstormProjects/CS-SCI/lesson_8&quot;,
+    &quot;node.js.detected.package.eslint&quot;: &quot;true&quot;,
+    &quot;node.js.detected.package.tslint&quot;: &quot;true&quot;,
+    &quot;node.js.selected.package.eslint&quot;: &quot;(autodetect)&quot;,
+    &quot;node.js.selected.package.tslint&quot;: &quot;(autodetect)&quot;,
+    &quot;nodejs_interpreter_path&quot;: &quot;C:/Users/User/AppData/Roaming/JetBrains/WebStorm2025.1/node/versions/22.17.1/node&quot;,
+    &quot;nodejs_package_manager_path&quot;: &quot;npm&quot;,
+    &quot;npm.start.executor&quot;: &quot;Run&quot;,
+    &quot;settings.editor.selected.configurable&quot;: &quot;settings.typescriptcompiler&quot;,
+    &quot;ts.external.directory.path&quot;: &quot;C:\\Users\\User\\AppData\\Roaming\\JetBrains\\WebStorm2025.1\\node\\versions\\22.17.1\\node_modules\\typescript\\lib&quot;
+  }
+}</component>
+  <component name="RunManager">
+    <configuration name="start" type="js.build_tools.npm" temporary="true" nameIsGenerated="true">
+      <package-json value="$PROJECT_DIR$/package.json" />
+      <command value="run" />
+      <scripts>
+        <script value="start" />
+      </scripts>
+      <node-interpreter value="project" />
+      <envs />
+      <method v="2" />
+    </configuration>
+    <recent_temporary>
+      <list>
+        <item itemvalue="npm.start" />
+      </list>
+    </recent_temporary>
+  </component>
+  <component name="TaskManager">
+    <task active="true" id="Default" summary="Default task">
+      <changelist id="85efebdf-2418-4cc4-8994-edf897f5d96d" name="Changes" comment="" />
+      <created>1752732313210</created>
+      <option name="number" value="Default" />
+      <option name="presentableId" value="Default" />
+      <updated>1752732313210</updated>
+      <workItem from="1752732315815" duration="371000" />
+      <workItem from="1797313199458" duration="7486000" />
+      <workItem from="1797333081400" duration="25000" />
+      <workItem from="1797400869336" duration="14000" />
+    </task>
+    <task id="LOCAL-00001" summary="Переделал 8 задание">
+      <option name="closed" value="true" />
+      <created>1797331294232</created>
+      <option name="number" value="00001" />
+      <option name="presentableId" value="LOCAL-00001" />
+      <option name="project" value="LOCAL" />
+      <updated>1797331294232</updated>
+    </task>
+    <task id="LOCAL-00002" summary="Переделал 8 задание">
+      <option name="closed" value="true" />
+      <created>1797332804301</created>
+      <option name="number" value="00002" />
+      <option name="presentableId" value="LOCAL-00002" />
+      <option name="project" value="LOCAL" />
+      <updated>1797332804301</updated>
+    </task>
+    <option name="localTasksCounter" value="3" />
+    <servers>
+      <YouTrack url="http://dev.belapple.ru:4653">
+        <username>denis</username>
+      </YouTrack>
+      <Gitlab url="http://gitlab.dev.belapple.ru">
+        <option name="currentProject">
+          <GitlabProject id="-1" />
+        </option>
+      </Gitlab>
+    </servers>
+  </component>
+  <component name="TypeScriptGeneratedFilesManager">
+    <option name="version" value="3" />
+  </component>
+  <component name="Vcs.Log.Tabs.Properties">
+    <option name="TAB_STATES">
+      <map>
+        <entry key="MAIN">
+          <value>
+            <State />
+          </value>
+        </entry>
+      </map>
+    </option>
+  </component>
+  <component name="VcsManagerConfiguration">
+    <MESSAGE value="Переделал 8 задание" />
+    <option name="LAST_COMMIT_MESSAGE" value="Переделал 8 задание" />
+  </component>
+</project>
